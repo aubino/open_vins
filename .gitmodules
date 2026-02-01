@@ -1,0 +1,3 @@
+[submodule "ov_core"]
+	path = ov_core
+	url = git@github.com:aubino/ov_core.git
